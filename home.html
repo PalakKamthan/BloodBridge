@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BloodBridge - Home</title>
+  <style>
+    /* Global Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #ffe6f0, #ff4b2b);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #fff;
+    }
+
+    /* Navigation Bar */
+    nav {
+      width: 100%;
+      display: flex;
+      justify-content: flex-end;
+      padding: 20px 40px;
+      background-color: rgba(255, 75, 43, 0.9);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: bold;
+      font-size: 16px;
+      transition: 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffdde0;
+      text-decoration: underline;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      margin-top: 80px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      color: #b10000;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #fff0f0;
+      margin-bottom: 40px;
+    }
+
+    /* Option Cards */
+    .options-container {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 60px;
+    }
+
+    .option-card {
+      background: #fff0f0;
+      color: #b10000;
+      border: 2px solid #b10000;
+      border-radius: 15px;
+      width: 220px;
+      height: 130px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+    }
+
+    .option-card:hover {
+      background-color: #b10000;
+      color: #fff;
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 600px) {
+      .options-container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .option-card {
+        width: 80%;
+      }
+
+      nav {
+        padding: 15px 20px;
+      }
+
+      nav a {
+        margin-left: 15px;
+        font-size: 14px;
+      }
+
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="bl.html">Donor Form</a>
+    <a href="redc.html">Receiver Form</a>
+    <a href="awareness.html">Awareness</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <h1>Welcome to BloodBridge</h1>
+    <p>Your small drop can save multiple lives.</p>
+  </div>
+
+  <!-- Option Cards -->
+  <div class="options-container">
+    <a class="option-card" href="bl.html">Become a Donor</a>
+    <a class="option-card" href="redc.html">Request Blood</a>
+    <a class="option-card" href="awareness.html">Why Donate?</a>
+    <a class="option-card" href="contact.html">Contact Us</a>
+  </div>
+
+</body>
+</html>

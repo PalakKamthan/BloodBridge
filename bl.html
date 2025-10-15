@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blood Donation Form</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(120deg, #ff4b2b, #ff416c);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .form-container {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(20px);
+      padding: 35px 30px;
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+      color: #fff;
+      width: 90%;
+      max-width: 400px;
+    }
+
+    .form-container h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 26px;
+      color: #fff;
+      letter-spacing: 1px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: 500;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    input[type="email"],
+    input[type="date"],
+    select {
+      width: 100%;
+      padding: 10px 12px;
+      margin-top: 6px;
+      border: none;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.95);
+      color: #333;
+      font-size: 14px;
+      outline: none;
+    }
+
+    select {
+      cursor: pointer;
+    }
+
+    .terms {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      margin-top: 18px;
+      font-size: 13px;
+      line-height: 1.4;
+    }
+
+    .terms input[type="checkbox"] {
+      margin-top: 4px;
+    }
+
+    input[type="submit"] {
+      width: 100%;
+      padding: 12px;
+      background-color: #fff;
+      color: #dd8888;
+      border: none;
+      border-radius: 10px;
+      margin-top: 25px;
+      font-weight: bold;
+      font-size: 15px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #ffe6e6;
+    }
+
+    @media (max-width: 480px) {
+      .form-container {
+        padding: 25px 20px;
+      }
+
+      .form-container h2 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <form class="form-container">
+    <h2>Blood Donation Form</h2>
+
+    <label for="name">Enter your name</label>
+    <input type="text" id="name" placeholder="Enter your name" required />
+
+    <label for="phone">Enter your phone number</label>
+    <input type="tel" id="phone" placeholder="Enter your phone number" required />
+
+    <label for="email">Enter your email</label>
+    <input type="email" id="email" placeholder="Enter your email" required />
+
+    <label for="blood">Blood group</label>
+    <input type="text" id="blood" placeholder="e.g. A+, O-, B+" required />
+
+    <label for="gender">Gender</label>
+    <select id="gender" required>
+      <option value="" disabled selected>Select your gender</option>
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+      <option value="other">Other</option>
+    </select>
+
+    <label for="hospital">Choose Hospital</label>
+    <select id="hospital" required>
+      <option value="" disabled selected>Select a hospital</option>
+      <option value="Apollo Hospital">Apollo Hospital</option>
+      <option value="Fortis Hospital">Fortis Hospital</option>
+      <option value="AIIMS Delhi">AIIMS Delhi</option>
+      <option value="Max Healthcare">Max Healthcare</option>
+      <option value="Other">Other</option>
+    </select>
+
+    <label for="date">Preferred Donation Date</label>
+    <input type="date" id="date" required />
+
+    <div class="terms">
+      <input type="checkbox" id="terms" required />
+      <label for="terms">By clicking Register, you agree to our Terms and Conditions and Privacy Policy.</label>
+    </div>
+
+    <input type="submit" value="Register" />
+  </form>
+
+</body>
+</html>
